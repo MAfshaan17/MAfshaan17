@@ -81,7 +81,7 @@ A Python network-security tool that analyzes traffic, tracks flows, detects susp
 |---|---|
 | AI Engineering | LLMs, RAG, LangGraph, AI Agents |
 | Backend | Python, FastAPI, Node.js, Express |
-| Frontend | React, Next.js, TypeScript, Tailwind |
+| Frontend | React, HTML, CSS, Next.js, TypeScript, Tailwind |
 | Databases | MongoDB, PostgreSQL, MySQL |
 | Languages | Python, C, C++, JavaScript, TypeScript |
 | Tools | Git, GitHub, Docker, Linux |
